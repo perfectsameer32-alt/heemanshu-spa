@@ -9,7 +9,7 @@ const About = () => {
         <div className="container" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
           <div className="about-img-wrapper" style={{ borderRadius: 'var(--radius-lg)', overflow: 'hidden' }}>
             <img
-              src="spa.jpeg"
+              src="images/spa.jpeg"
               alt="Professional Therapist"
               style={{ width: '100%', height: 'auto', display: 'block' }}
             />

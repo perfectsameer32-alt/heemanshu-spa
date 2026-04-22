@@ -41,7 +41,7 @@ const Services = () => {
       description: 'Many women are not able to orgasm during sex. This is a common problem, but it is not something that you have to live with. I can help you with that. I am a Top rated sex service provider in India.I can do gay sex also for gay people.',
       duration: '120 mins',
       price: '$30',
-      image: "service.avif"
+      image: "/images/service.avif"
     }
   ];
 
