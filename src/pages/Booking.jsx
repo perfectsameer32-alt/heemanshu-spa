@@ -56,7 +56,23 @@ const Booking = () => {
         throw new Error(error.message);
       }
       
-      // Redirect logic removed. Zapier integration handles the WhatsApp message asynchronously!
+      // 2. Send real-time WhatsApp notification via secure Vercel API backend
+      try {
+        const notifyResponse = await fetch('/api/notify', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(formData),
+        });
+        
+        if (!notifyResponse.ok) {
+          console.error('WhatsApp notification failed:', await notifyResponse.text());
+        }
+      } catch (notifyErr) {
+        console.error('Failed to trigger WhatsApp API:', notifyErr);
+      }
+      
       setIsSuccess(true);
     } catch (err) {
       console.error('Booking failed:', err);
